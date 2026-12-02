@@ -5,7 +5,8 @@ repo_url = "https://github.com/djog/tank_battalion"
 edit_uri = "blob/master/docs/"
 
 nav = [
-  { "Start" = "README.md"}
+  { "Start" = "README.md"},
+  { "History" = "history.md" },
 ]
 
 [project.theme]
